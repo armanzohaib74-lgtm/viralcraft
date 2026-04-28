@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ViralCraft — Short-Form Video Agency</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #0a0a0a; color: #fff; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 60px; background: #0a0a0a; border-bottom: 1px solid #1f1f1f; }
+    nav .logo { font-size: 1.6rem; font-weight: 800; color: #ff4d4d; letter-spacing: -1px; }
+    nav a { color: #ccc; text-decoration: none; margin-left: 30px; font-size: 0.95rem; }
+    nav a:hover { color: #ff4d4d; }
+    .hero { text-align: center; padding: 100px 20px 80px; background: linear-gradient(180deg, #0a0a0a 0%, #110505 100%); }
+    .hero h1 { font-size: 3.2rem; font-weight: 900; line-height: 1.2; max-width: 800px; margin: 0 auto 20px; }
+    .hero h1 span { color: #ff4d4d; }
+    .hero p { font-size: 1.2rem; color: #aaa; max-width: 600px; margin: 0 auto 40px; }
+    .btn { display: inline-block; background: #ff4d4d; color: #fff; padding: 16px 40px; border-radius: 8px; font-size: 1.1rem; font-weight: 700; text-decoration: none; transition: 0.2s; }
+    .btn:hover { background: #e03030; transform: translateY(-2px); }
+    .btn-outline { background: transparent; border: 2px solid #ff4d4d; color: #ff4d4d; margin-left: 15px; }
+    .btn-outline:hover { background: #ff4d4d; color: #fff; }
+    .stats { display: flex; justify-content: center; gap: 60px; padding: 60px 20px; background: #111; }
+    .stat { text-align: center; }
+    .stat h2 { font-size: 2.5rem; font-weight: 900; color: #ff4d4d; }
+    .stat p { color: #aaa; margin-top: 5px; }
+    .services { padding: 80px 60px; text-align: center; }
+    .services h2 { font-size: 2.2rem; font-weight: 800; margin-bottom: 50px; }
+    .cards { display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; }
+    .card { background: #141414; border: 1px solid #222; border-radius: 16px; padding: 40px 30px; width: 280px; text-align: left; transition: 0.2s; }
+    .card:hover { border-color: #ff4d4d; transform: translateY(-4px); }
+    .card .icon { font-size: 2.5rem; margin-bottom: 20px; }
+    .card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; }
+    .card p { color: #888; font-size: 0.95rem; line-height: 1.6; }
+    .pricing { padding: 80px 60px; background: #0d0d0d; text-align: center; }
+    .pricing h2 { font-size: 2.2rem; font-weight: 800; margin-bottom: 50px; }
+    .plans { display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; }
+    .plan { background: #141414; border: 1px solid #222; border-radius: 16px; padding: 40px 30px; width: 280px; }
+    .plan.popular { border-color: #ff4d4d; }
+    .plan .badge { background: #ff4d4d; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 4px 12px; border-radius: 20px; display: inline-block; margin-bottom: 15px; }
+    .plan h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 10px; }
+    .plan .price { font-size: 2.5rem; font-weight: 900; color: #ff4d4d; margin: 15px 0; }
+    .plan .price span { font-size: 1rem; color: #888; font-weight: 400; }
+    .plan ul { list-style: none; text-align: left; margin: 20px 0 30px; }
+    .plan ul li { color: #aaa; padding: 6px 0; font-size: 0.9rem; }
+    .plan ul li::before { content: "✅ "; }
+    .testimonials { padding: 80px 60px; text-align: center; }
+    .testimonials h2 { font-size: 2.2rem; font-weight: 800; margin-bottom: 50px; }
+    .testi-cards { display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; }
+    .testi { background: #141414; border: 1px solid #222; border-radius: 16px; padding: 30px; width: 300px; text-align: left; }
+    .testi p { color: #ccc; font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; }
+    .testi .author { font-weight: 700; color: #ff4d4d; }
+    .testi .role { color: #777; font-size: 0.85rem; }
+    .cta { padding: 100px 20px; text-align: center; background: linear-gradient(180deg, #0a0a0a, #1a0505); }
+    .cta h2 { font-size: 2.5rem; font-weight: 900; margin-bottom: 20px; }
+    .cta p { color: #aaa; margin-bottom: 40px; font-size: 1.1rem; }
+    footer { padding: 30px 60px; background: #080808; border-top: 1px solid #1f1f1f; display: flex; justify-content: space-between; color: #555; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">ViralCraft⚡</div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+    <a href="mailto:armanzohaib74@gmail.com" class="btn" style="padding:10px 24px;font-size:0.9rem;">Get Started →</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>We Turn Your Business Into a <span>Viral Brand</span> on TikTok & Instagram</h1>
+  <p>Done-for-you short-form video content. We handle everything — editing, posting, strategy. You just watch your audience grow.</p>
+  <a href="mailto:armanzohaib74@gmail.com" class="btn">Get a Free Week Trial →</a>
+  <a href="#pricing" class="btn btn-outline">See Pricing</a>
+</section>
+
+<section class="stats">
+  <div class="stat"><h2>50M+</h2><p>Views Generated</p></div>
+  <div class="stat"><h2>120+</h2><p>Happy Clients</p></div>
+  <div class="stat"><h2>3x</h2><p>Average Follower Growth</p></div>
+  <div class="stat"><h2>48hr</h2><p>Turnaround Time</p></div>
+</section>
+
+<section class="services" id="services">
+  <h2>What We Do For You</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🎬</div>
+      <h3>Video Editing</h3>
+      <p>Professional short-form edits optimized for TikTok, Reels & YouTube Shorts. Captions, music, branding included.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📅</div>
+      <h3>Content Scheduling</h3>
+      <p>We post consistently at peak times so your audience never forgets you. 15-30 posts per month.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📈</div>
+      <h3>Trend Research</h3>
+      <p>We find what's going viral in your niche and replicate it for your brand. Stay ahead always.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>Brand Strategy</h3>
+      <p>We build a consistent look, feel and voice for your business across all platforms.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <h2>Simple, Transparent Pricing</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Starter</h3>
+      <div class="price">$499<span>/mo</span></div>
+      <ul>
+        <li>12 Short Videos/Month</li>
+        <li>TikTok + Instagram Reels</li>
+        <li>Captions & Hashtags</li>
+        <li>Brand Watermark</li>
+        <li>Monthly Report</li>
+      </ul>
+      <a href="mailto:armanzohaib74@gmail.com?subject=Starter Plan" class="btn" style="width:100%;text-align:center;display:block;">Get Started</a>
+    </div>
+    <div class="plan popular">
+      <div class="badge">⭐ MOST POPULAR</div>
+      <h3>Growth</h3>
+      <div class="price">$799<span>/mo</span></div>
+      <ul>
+        <li>20 Short Videos/Month</li>
+        <li>TikTok + Instagram + YouTube</li>
+        <li>Captions, Music & Hashtags</li>
+        <li>Full Brand Package</li>
+        <li>Trend Research Included</li>
+        <li>Weekly Reports</li>
+      </ul>
+      <a href="mailto:armanzohaib74@gmail.com?subject=Growth Plan" class="btn" style="width:100%;text-align:center;display:block;">Get Started</a>
+    </div>
+    <div class="plan">
+      <h3>Pro</h3>
+      <div class="price">$1,299<span>/mo</span></div>
+      <ul>
+        <li>30+ Short Videos/Month</li>
+        <li>All Platforms</li>
+        <li>Advanced Editing + Animation</li>
+        <li>Ad Creatives Included</li>
+        <li>Dedicated Account Manager</li>
+        <li>Daily Reports</li>
+      </ul>
+      <a href="mailto:armanzohaib74@gmail.com?subject=Pro Plan" class="btn" style="width:100%;text-align:center;display:block;">Get Started</a>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <h2>What Our Clients Say</h2>
+  <div class="testi-cards">
+    <div class="testi">
+      <p>"ViralCraft tripled our Instagram followers in 6 weeks. Their content is exactly what our customers want to see. Worth every penny."</p>
+      <div class="author">Sarah M.</div>
+      <div class="role">Owner, Bloom Beauty Salon — Austin, TX</div>
+    </div>
+    <div class="testi">
+      <p>"We went from 200 to 4,800 TikTok followers in 2 months. Our restaurant is now fully booked every weekend. Incredible ROI."</p>
+      <div class="author">James R.</div>
+      <div class="role">Owner, The Corner Grill — Miami, FL</div>
+    </div>
+    <div class="testi">
+      <p>"Professional, fast and the videos actually look amazing. Our gym membership signups went up 40% since we started."</p>
+      <div class="author">Mike T.</div>
+      <div class="role">Owner, IronCore Fitness — Chicago, IL</div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>Ready to Go Viral?</h2>
+  <p>Get your first week FREE. No contract, no risk. Cancel anytime.</p>
+  <a href="mailto:armanzohaib74@gmail.com?subject=Free Trial Request" class="btn">Start Your Free Trial →</a>
+</section>
+
+<footer>
+  <div>© 2025 ViralCraft. All rights reserved.</div>
+  <div>hello@viralcraft.co | armanzohaib74@gmail.com</div>
+</footer>
+
+</body>
+</html>
